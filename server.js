@@ -1,6 +1,6 @@
 // Renvossa early access waitlist backend.
 // Free Render web service. Every signup is committed to the private GitHub repo
-// d3lynch26-stack/renvossa-waitlist (branch waitlist-data), so entries survive
+// d3lynch26-stack/renvossa-waitlist-data (branch waitlist-data), so entries survive
 // restarts and redeploys of the free instance, whose local disk is not kept.
 "use strict";
 const http = require("http");
@@ -11,7 +11,7 @@ const crypto = require("crypto");
 const { execFile } = require("child_process");
 
 const PORT = process.env.PORT || 10000;
-const REPO = process.env.WAITLIST_REPO || "git@github.com:d3lynch26-stack/renvossa-waitlist.git";
+const REPO = process.env.WAITLIST_REPO || "git@github.com:d3lynch26-stack/renvossa-waitlist-data.git";
 const BRANCH = process.env.WAITLIST_BRANCH || "waitlist-data";
 const DATA_DIR = process.env.WAITLIST_DATA_DIR || path.join(os.tmpdir(), "renvossa-waitlist-data");
 const DATA_FILE = "waitlist entries.jsonl";
